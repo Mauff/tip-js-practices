@@ -18,3 +18,6 @@
 - [Практическая работа № 7](./practice-07/README.md)
 - [Практическая работа № 8](./practice-08/README.md) 
 - [Практическая работа № 9](./practice-09/README.md)
+- [Практическая работа № 13](./practice-13/README.md)
+- [Практическая работа № 14](./practice-14/README.md)
+- [Контрольная работа № 5](./control-05/README.md)
